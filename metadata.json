@@ -1,0 +1,6 @@
+{
+  "name": "SAMTECH | Computers & Electronics",
+  "description": "Samtech Computers & Electronics. Professional phone, laptop, computer and electronics repairs in Lagos, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
